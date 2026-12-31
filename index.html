@@ -1,234 +1,132 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Amethyst House Hair Salon</title>
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Marcellus&family=Sora:wght@300;400;500;600;700&display=swap"
-			rel="stylesheet"
-		/>
-		<link rel="stylesheet" href="style.css" />
-	</head>
-	<body>
-		<header class="hero" id="top">
-			<nav class="topbar">
-				<div class="brand">Amethyst House</div>
-				<div class="menu">
-					<a href="#services">Services</a>
-					<a href="#team">Team</a>
-					<a href="#gallery">Gallery</a>
-					<a href="#booking" class="menu__cta">Book</a>
-				</div>
-			</nav>
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amethyst House | Lash and brow website concept by MO-WEBCO</title>
+<meta name="description" content="A concept website for a lash and brow studio. Choose a set, see the time and price, and request an appointment.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c1424">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@500;650&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=amethyst">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
 
-			<div class="hero__panel reveal">
-				<p class="eyebrow">Purple Theme Luxury Hair Salon</p>
-				<h1>Amethyst House Hair Salon</h1>
-				<p>
-					An elevated color atelier where deep plum interiors, soft violet light,
-					and expert precision styling create a modern feminine sanctuary for
-					clients who expect editorial-level results.
-				</p>
-				<div class="hero__actions">
-					<a href="#booking" class="btn btn--solid">Reserve Appointment</a>
-					<a href="#gallery" class="btn btn--ghost">View Gallery</a>
-				</div>
-			</div>
-		</header>
+<header class="top">
+  <a class="mark" href="#top">Amethyst House</a>
+  <nav aria-label="Main">
+    <a href="#sets">Sets</a>
+    <a href="#after">Aftercare</a>
+  </nav>
+  <a class="top-book" href="#book">Request a set</a>
+</header>
 
-		<main>
-			<section class="section intro reveal">
-				<div>
-					<p class="kicker">Signature Experience</p>
-					<h2>Designed For Women Who Invest In Image</h2>
-					<p>
-						Every appointment begins with a face-shape and lifestyle consultation,
-						followed by a tea service and custom treatment map. The result is a
-						luxury session that feels private, intentional, and tailored to your
-						calendar, wardrobe, and personal aesthetic.
-					</p>
-				</div>
-				<img
-					src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=80"
-					alt="Luxury hair salon styling station with elegant mirrors"
-				/>
-			</section>
+<main id="main">
+  <section class="hero" id="top">
+    <img src="images/lashes.jpg" width="1400" height="1867" alt="Close-up of a finished lash extension set on an open eye" fetchpriority="high">
+    <div class="hero-copy">
+      <p class="kicker">Lash and brow studio</p>
+      <h1>Lashes, mapped one at a time.</h1>
+      <p>Choose classic, hybrid, or volume. The price and the time stay on screen while you decide.</p>
+      <a class="btn" href="#sets">Choose a set</a>
+    </div>
+  </section>
 
-			<section class="section" id="services">
-				<div class="section__head reveal">
-					<p class="kicker">Services & Prices</p>
-					<h2>Premium Service Menu</h2>
-				</div>
-				<div class="service-grid">
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" alt="Precision haircut and styling in progress" />
-						<h3>Precision Design Haircut</h3>
-						<p>
-							Architecture-led shaping with a couture blowout finish for movement
-							that stays elegant as it grows.
-						</p>
-						<div class="service-meta">
-							<span>75 min</span>
-							<strong>$120</strong>
-						</div>
-					</article>
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80" alt="Luxury hair coloring session" />
-						<h3>Dimensional Color Atelier</h3>
-						<p>
-							Multi-tone color placement, gloss refinement, and tone balancing for
-							luminous depth and long-wear richness.
-						</p>
-						<div class="service-meta">
-							<span>150 min</span>
-							<strong>From $260</strong>
-						</div>
-					</article>
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80" alt="Hair gloss treatment for shine" />
-						<h3>Royal Gloss & Tone Ritual</h3>
-						<p>
-							Corrective toning and shine infusion to refresh dull color and restore
-							a polished, expensive finish.
-						</p>
-						<div class="service-meta">
-							<span>50 min</span>
-							<strong>$110</strong>
-						</div>
-					</article>
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=80" alt="Silk press styling with smooth finish" />
-						<h3>Silk Press Signature Styling</h3>
-						<p>
-							Humidity-shield styling with heat protection, serum layering, and
-							photo-ready finish.
-						</p>
-						<div class="service-meta">
-							<span>70 min</span>
-							<strong>$140</strong>
-						</div>
-					</article>
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1523263685509-57c1d050d19b?auto=format&fit=crop&w=900&q=80" alt="Intensive hair repair treatment" />
-						<h3>Bond Rebuild Ceremony</h3>
-						<p>
-							Intensive protein and moisture protocol for chemically stressed hair,
-							rebuilding resilience and softness.
-						</p>
-						<div class="service-meta">
-							<span>60 min</span>
-							<strong>$165</strong>
-						</div>
-					</article>
-					<article class="service-card reveal">
-						<img src="https://images.unsplash.com/photo-1525258946800-98cfd641d0de?auto=format&fit=crop&w=900&q=80" alt="Bridal hair styling preparation" />
-						<h3>Bridal Hair Curation</h3>
-						<p>
-							Trial consultation, look design, and event styling to ensure a
-							seamless, camera-ready bridal presence.
-						</p>
-						<div class="service-meta">
-							<span>120 min</span>
-							<strong>From $320</strong>
-						</div>
-					</article>
-				</div>
-			</section>
+  <section class="sets" id="sets">
+    <div class="sets-copy">
+      <h2>Sets and fills</h2>
+      <p>A first appointment includes the mapping. Fills are for clients already wearing a set from this studio.</p>
+    </div>
+    <div class="set-list">
+      <button class="set" type="button" data-name="Classic" data-price="140" data-mins="120" aria-pressed="true">
+        <span class="set-name">Classic</span>
+        <span class="set-note">One extension on one natural lash. Quiet, and easy to wear every day.</span>
+        <span class="set-meta">2 h · $140</span>
+      </button>
+      <button class="set" type="button" data-name="Hybrid" data-price="165" data-mins="135" aria-pressed="false">
+        <span class="set-name">Hybrid</span>
+        <span class="set-note">Classic lashes mixed with a few fans, for more texture without a full volume set.</span>
+        <span class="set-meta">2 h 15 min · $165</span>
+      </button>
+      <button class="set" type="button" data-name="Volume" data-price="195" data-mins="150" aria-pressed="false">
+        <span class="set-name">Volume</span>
+        <span class="set-note">Handmade fans for a fuller line. Best if your natural lashes can hold the weight.</span>
+        <span class="set-meta">2 h 30 min · $195</span>
+      </button>
+      <button class="set" type="button" data-name="Fill" data-price="85" data-mins="75" aria-pressed="false">
+        <span class="set-name">Fill</span>
+        <span class="set-note">For a set done here, about two to three weeks later. Not a full new set.</span>
+        <span class="set-meta">1 h 15 min · $85</span>
+      </button>
+    </div>
+    <aside class="ticket" aria-live="polite">
+      <p class="ticket-label">Your appointment</p>
+      <p id="summary">Classic set</p>
+      <p class="ticket-price"><span id="total">$140</span> <span id="time">2 h</span></p>
+      <label class="addon"><input id="brows" type="checkbox"> Add a brow shape <span>+$25 · 20 min</span></label>
+      <a class="btn" href="#book">Request this</a>
+    </aside>
+  </section>
 
-			<section class="section" id="team">
-				<div class="section__head reveal">
-					<p class="kicker">Meet The Team</p>
-					<h2>Senior Stylists & Color Specialists</h2>
-				</div>
-				<div class="team-grid">
-					<article class="team-card reveal">
-						<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Creative director stylist portrait" />
-						<h3>Elena Ward</h3>
-						<p>Creative Director | Precision Cuts</p>
-					</article>
-					<article class="team-card reveal">
-						<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="Senior color specialist portrait" />
-						<h3>Maya Sinclair</h3>
-						<p>Color Atelier Lead | Balayage & Tone</p>
-					</article>
-					<article class="team-card reveal">
-						<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="Luxury styling specialist portrait" />
-						<h3>Nadia Cole</h3>
-						<p>Session Stylist | Editorial Finish</p>
-					</article>
-				</div>
-			</section>
+  <section class="shots">
+    <figure>
+      <img src="images/apply.jpg" width="1200" height="1807" alt="A lash artist placing extensions with two pairs of tweezers" loading="lazy">
+      <figcaption>Extensions are placed one lash at a time.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/session.jpg" width="1200" height="800" alt="A lash artist working over a client lying down under a lamp" loading="lazy">
+      <figcaption>You lie down. The appointment is quiet.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/brows.jpg" width="1200" height="1800" alt="Brows being brushed and shaped with tweezers" loading="lazy">
+      <figcaption>Brow shaping, if you add it.</figcaption>
+    </figure>
+  </section>
 
-			<section class="section" id="gallery">
-				<div class="section__head reveal">
-					<p class="kicker">Visual Portfolio</p>
-					<h2>Signature Looks Gallery</h2>
-				</div>
-				<div class="gallery-grid">
-					<img class="reveal" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Glossy blowout hairstyle" />
-					<img class="reveal" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Dimensional hair color transformation" />
-					<img class="reveal" src="https://images.unsplash.com/photo-1484519332611-516457305ff6?auto=format&fit=crop&w=800&q=80" alt="Elegant salon styling in purple atmosphere" />
-					<img class="reveal" src="https://images.unsplash.com/photo-1522337094846-8a8180f4f3f2?auto=format&fit=crop&w=800&q=80" alt="Bridal hair styling session" />
-					<img class="reveal" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80" alt="Hair treatment and shine ritual" />
-					<img class="reveal" src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80" alt="Luxury salon interior with mirrors and styling chairs" />
-				</div>
-			</section>
+  <section class="after" id="after">
+    <h2>The first two days</h2>
+    <div class="after-grid">
+      <article>
+        <h3>Keep them dry</h3>
+        <p>No washing the lashes, steam, or a long shower until the next day. Water too soon can weaken the bond.</p>
+      </article>
+      <article>
+        <h3>No oil</h3>
+        <p>Oil cleansers and heavy creams loosen extensions. Use the aftercare the studio gives you.</p>
+      </article>
+      <article>
+        <h3>Do not pull</h3>
+        <p>If a lash twists or pokes, tell the studio. Pulling it can take your natural lash with it.</p>
+      </article>
+      <article>
+        <h3>Book the fill</h3>
+        <p>Most sets need a fill in two to three weeks. Waiting longer usually means starting again.</p>
+      </article>
+    </div>
+  </section>
 
-			<section class="section booking" id="booking">
-				<div class="section__head reveal">
-					<p class="kicker">Reserve Your Session</p>
-					<h2>Booking Request</h2>
-				</div>
-				<form id="bookingForm" class="booking-form reveal" novalidate>
-					<label>
-						Full Name
-						<input type="text" name="name" required />
-					</label>
-					<label>
-						Email Address
-						<input type="email" name="email" required />
-					</label>
-					<label>
-						Preferred Service
-						<select name="service" required>
-							<option value="">Select a service</option>
-							<option value="Precision Design Haircut">Precision Design Haircut</option>
-							<option value="Dimensional Color Atelier">Dimensional Color Atelier</option>
-							<option value="Royal Gloss & Tone Ritual">Royal Gloss & Tone Ritual</option>
-							<option value="Silk Press Signature Styling">Silk Press Signature Styling</option>
-							<option value="Bond Rebuild Ceremony">Bond Rebuild Ceremony</option>
-							<option value="Bridal Hair Curation">Bridal Hair Curation</option>
-						</select>
-					</label>
-					<label>
-						Preferred Date
-						<input type="date" name="date" required />
-					</label>
-					<button type="submit" class="btn btn--solid">Submit Booking Request</button>
-					<p id="bookingMessage" role="status" aria-live="polite"></p>
-				</form>
-			</section>
+  <section class="book" id="book">
+    <h2>Request a time</h2>
+    <form id="bookForm">
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+      <label for="day">Preferred day</label>
+      <input id="day" name="day" type="date" required>
+      <button class="btn" type="submit">Send request</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </section>
+</main>
 
-			<section class="section audience reveal">
-				<p class="kicker">Target Audience</p>
-				<h2>Who This Brand Attracts</h2>
-				<p>
-					Amethyst House is built for affluent professionals, brides, founders,
-					and style-forward women who want expert-led transformations in a calm,
-					beautifully curated space. The purple brand language signals prestige,
-					creativity, and confidence, while transparent premium pricing and
-					high-touch service rituals reinforce trust and exclusivity.
-				</p>
-			</section>
-		</main>
+<footer>
+  <p>Amethyst House is a concept website, not a real studio. Designed and built by <a href="https://mowebco.org/">MO-WEBCO</a>. Photos from Pexels.</p>
+</footer>
 
-		<footer class="footer">
-			<p>Amethyst House portfolio concept for premium marketing, digital campaigns, and client outreach.</p>
-		</footer>
-
-		<script src="script.js"></script>
-	</body>
+<script src="script.js?v=amethyst"></script>
+</body>
 </html>
